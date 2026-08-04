@@ -1,0 +1,17 @@
+{
+  "name": "nxdir",
+  "owner": { "name": "Nadir Saleh", "url": "https://github.com/nxdir-s" },
+  "description": "Claude Code skills and agents by nxdir-s",
+  "plugins": [
+    {
+      "name": "nxdir-skills",
+      "source": "./",
+      "description": "Claude Code skills and agents for development workflows, starting with a session-changelog generator",
+      "author": { "name": "Nadir Saleh" },
+      "repository": "https://github.com/nxdir-s/skills",
+      "license": "MIT",
+      "category": "productivity",
+      "keywords": ["changelog", "documentation", "session-notes", "workflow"]
+    }
+  ]
+}
