@@ -1,6 +1,6 @@
 # Skills
 
-My personal collection of [Claude Code](https://claude.com/claude-code) skills — and, soon, agents — packaged as the `nxdir-skills` plugin so you can install everything with two commands.
+My personal collection of [Claude Code](https://claude.com/claude-code) skills (and, soon, agents) packaged as the `nxdir-skills` plugin so you can install everything with two commands.
 
 ## Installation
 
@@ -11,7 +11,7 @@ From any Claude Code session:
 /plugin install nxdir-skills@nxdir
 ```
 
-Skills are namespaced under the plugin, e.g. `/nxdir-skills:changelog`. To pull the latest changes later, run `/plugin marketplace update nxdir` — every push to `main` is a new version.
+Skills are namespaced under the plugin, e.g. `/nxdir-skills:changelog`. To pull the latest changes later, run `/plugin marketplace update nxdir`. Every push to `main` is a new version.
 
 ## What's inside
 
@@ -29,8 +29,8 @@ agents/           (planned) one markdown file per agent
 
 ## Agents (planned)
 
-No agents yet. When added, each will live at `agents/<name>.md` and load automatically with the plugin as `nxdir-skills:<name>` — just run `/plugin marketplace update nxdir`, no reinstall needed.
+No agents yet. When added, each will live at `agents/<name>.md` and load automatically with the plugin as `nxdir-skills:<name>`. Just run `/plugin marketplace update nxdir`, no reinstall needed.
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MIT. See [LICENSE](LICENSE).
